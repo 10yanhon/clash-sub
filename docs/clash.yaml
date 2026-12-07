@@ -1,19 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-156.245.232.239-5727
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  tls: ''
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇭🇰HK-47.244.120.197-0266
   network: ws
   port: 36703
@@ -103,10 +90,22 @@ proxies:
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
     path: /
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-103.24.95.119-0678
+  network: ws
+  port: 8080
+  server: yh1.dtku41.xyz
+  tls: ''
+  type: vmess
+  uuid: 34c0bb5e-c120-432d-9c58-bd7d82c7397b
+  ws-opts:
+    headers:
+      Host: uh-lawyers-instruments-kernel.trycloudflare.com
+    path: 34c0bb5e-c120-432d-9c58-bd7d82c7397b-vm
 proxy-groups:
 - name: 🔰 节点选择
   proxies:
-  - 🇭🇰HK-156.245.232.239-5727
   - 🇭🇰HK-47.244.120.197-0266
   - 🇭🇰HK-47.244.120.197-0268
   - 🇭🇰HK-47.244.120.197-0545
@@ -114,6 +113,7 @@ proxy-groups:
   - 🇭🇰HK-20.239.145.115-0588
   - 🇭🇰HK-165.154.244.100-0620
   - 🇭🇰HK-47.86.90.31-0637
+  - 🇭🇰HK-103.24.95.119-0678
   type: select
 rules:
 - MATCH,🔰 节点选择
