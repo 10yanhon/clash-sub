@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-156.245.232.239-0256
+  name: 🇭🇰HK-156.245.232.239-0288
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -14,7 +14,20 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-20.239.145.115-0554
+  name: 🇭🇰HK-219.76.13.180-0111
+  network: ws
+  port: 443
+  server: 219.76.13.180
+  tls: tls
+  type: vmess
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  ws-opts:
+    headers:
+      Host: clash6.ssr-free.xyz
+    path: /dongtaiwang.com
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-20.239.145.115-0575
   network: ws
   port: 443
   server: 20.239.145.115
@@ -27,7 +40,7 @@ proxies:
     path: /
 - alterId: 2
   cipher: auto
-  name: 🇭🇰HK-165.154.244.100-0586
+  name: 🇭🇰HK-165.154.244.100-0607
   network: ws
   port: 443
   server: 165.154.244.100
@@ -40,7 +53,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-103.24.95.119-0677
+  name: 🇭🇰HK-103.24.95.119-0692
   network: ws
   port: 8080
   server: yh1.dtku41.xyz
@@ -53,7 +66,7 @@ proxies:
     path: 34c0bb5e-c120-432d-9c58-bd7d82c7397b-vm
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-103.24.95.119-0678
+  name: 🇭🇰HK-103.24.95.119-0693
   network: ws
   port: 8080
   server: yh2.dtku41.xyz
@@ -67,11 +80,12 @@ proxies:
 proxy-groups:
 - name: 🔰 节点选择
   proxies:
-  - 🇭🇰HK-156.245.232.239-0256
-  - 🇭🇰HK-20.239.145.115-0554
-  - 🇭🇰HK-165.154.244.100-0586
-  - 🇭🇰HK-103.24.95.119-0677
-  - 🇭🇰HK-103.24.95.119-0678
+  - 🇭🇰HK-156.245.232.239-0288
+  - 🇭🇰HK-219.76.13.180-0111
+  - 🇭🇰HK-20.239.145.115-0575
+  - 🇭🇰HK-165.154.244.100-0607
+  - 🇭🇰HK-103.24.95.119-0692
+  - 🇭🇰HK-103.24.95.119-0693
   type: select
 rules:
 - MATCH,🔰 节点选择
