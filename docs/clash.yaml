@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-156.245.232.239-5858
+  name: 🇭🇰HK-156.245.232.239-7522
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -14,64 +14,44 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-20.239.145.115-0648
-  network: ws
-  port: 443
-  server: 20.239.145.115
+  name: 🇭🇰HK-47.242.193.213-0247
+  network: http
+  port: 26605
+  server: 47.242.193.213
   tls: ''
   type: vmess
-  uuid: 4893ed3e-8a5f-48dc-aa1e-bbc2e67a065b
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- alterId: 2
+  uuid: 59f44d1e-c2e7-4de9-983a-4727bb861f43
+  ws-opts: {}
+- alterId: 0
   cipher: auto
-  name: 🇭🇰HK-165.154.244.100-0680
+  name: 🇭🇰HK-47.243.182.204-0246
+  network: http
+  port: 22082
+  server: 47.243.182.204
+  tls: ''
+  type: vmess
+  uuid: f46292d1-a5c6-44e3-9539-c45ea9f7ec6a
+  ws-opts: {}
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-207.46.147.148-0209
   network: ws
   port: 443
-  server: 165.154.244.100
+  server: fullaccesstohongkongnet.azurewebsites.net
   tls: tls
   type: vmess
-  uuid: 2cc10f9c-fb02-3e45-b619-c3b98cde912a
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
   ws-opts:
     headers:
-      Host: ''
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-103.24.95.119-0725
-  network: ws
-  port: 8080
-  server: yh1.dtku41.xyz
-  tls: ''
-  type: vmess
-  uuid: 34c0bb5e-c120-432d-9c58-bd7d82c7397b
-  ws-opts:
-    headers:
-      Host: uh-lawyers-instruments-kernel.trycloudflare.com
-    path: 34c0bb5e-c120-432d-9c58-bd7d82c7397b-vm
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-103.24.95.119-0726
-  network: ws
-  port: 8080
-  server: yh2.dtku41.xyz
-  tls: ''
-  type: vmess
-  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
-  ws-opts:
-    headers:
-      Host: per-essex-patterns-bowling.trycloudflare.com
-    path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
+      Host: fullaccesstohongkongnet.azurewebsites.net
+    path: /ws
 proxy-groups:
 - name: 🔰 节点选择
   proxies:
-  - 🇭🇰HK-156.245.232.239-5858
-  - 🇭🇰HK-20.239.145.115-0648
-  - 🇭🇰HK-165.154.244.100-0680
-  - 🇭🇰HK-103.24.95.119-0725
-  - 🇭🇰HK-103.24.95.119-0726
+  - 🇭🇰HK-156.245.232.239-7522
+  - 🇭🇰HK-47.242.193.213-0247
+  - 🇭🇰HK-47.243.182.204-0246
+  - 🇭🇰HK-207.46.147.148-0209
   type: select
 rules:
 - MATCH,🔰 节点选择
