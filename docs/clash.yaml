@@ -1,7 +1,35 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-156.245.232.239-3367
+  network: ws
+  port: 35043
+  server: 156.245.232.239
+  tls: ''
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-104.208.96.44-0491
+  network: ws
+  port: 80
+  server: 104.208.96.44
+  tls: ''
+  type: vmess
+  uuid: 80e94af6-e42a-4dbc-8f4b-c5f99bf97d3d
+  ws-opts:
+    headers:
+      Host: ''
+    path: /zh-cn/download
 proxy-groups:
 - name: 🔰 节点选择
-  proxies: []
+  proxies:
+  - 🇭🇰HK-156.245.232.239-3367
+  - 🇭🇰HK-104.208.96.44-0491
   type: select
 rules:
 - MATCH,🔰 节点选择
