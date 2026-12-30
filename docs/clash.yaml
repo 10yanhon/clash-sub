@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-156.245.232.239-5408
+  name: 🇭🇰HK-156.245.232.239-5426
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -14,7 +14,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-47.86.198.75-2412
+  name: 🇭🇰HK-47.86.198.75-0694
   network: ws
   port: 80
   server: 47.86.198.75
@@ -27,7 +27,7 @@ proxies:
     path: /spn.html
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-20.239.145.115-0864
+  name: 🇭🇰HK-20.239.145.115-0857
   network: ws
   port: 443
   server: 20.239.145.115
@@ -40,7 +40,7 @@ proxies:
     path: /
 - alterId: 2
   cipher: auto
-  name: 🇭🇰HK-165.154.244.100-0896
+  name: 🇭🇰HK-165.154.244.100-0889
   network: ws
   port: 443
   server: 165.154.244.100
@@ -53,7 +53,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-219.78.137.197-1187
+  name: 🇭🇰HK-219.78.137.197-1180
   network: ws
   port: 80
   server: c004e6fe-t1i9s0-tm53cm-1ol97.hkt.tcpbbr.net
@@ -66,7 +66,7 @@ proxies:
     path: /
 - alterId: 64
   cipher: auto
-  name: 🇭🇰HK-64.120.121.21-1225
+  name: 🇭🇰HK-64.120.121.21-1218
   network: ws
   port: 30002
   server: 64.120.121.21
@@ -79,7 +79,7 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-104.208.96.44-1247
+  name: 🇭🇰HK-104.208.96.44-1240
   network: ws
   port: 80
   server: 104.208.96.44
@@ -90,16 +90,27 @@ proxies:
     headers:
       Host: ''
     path: /zh-cn/download
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-8.210.131.2-1885
+  network: http
+  port: 31357
+  server: 8.210.131.2
+  tls: ''
+  type: vmess
+  uuid: 618c0914-e31e-4b82-8289-2e7a47e48dfd
+  ws-opts: {}
 proxy-groups:
 - name: 🔰 节点选择
   proxies:
-  - 🇭🇰HK-156.245.232.239-5408
-  - 🇭🇰HK-47.86.198.75-2412
-  - 🇭🇰HK-20.239.145.115-0864
-  - 🇭🇰HK-165.154.244.100-0896
-  - 🇭🇰HK-219.78.137.197-1187
-  - 🇭🇰HK-64.120.121.21-1225
-  - 🇭🇰HK-104.208.96.44-1247
+  - 🇭🇰HK-156.245.232.239-5426
+  - 🇭🇰HK-47.86.198.75-0694
+  - 🇭🇰HK-20.239.145.115-0857
+  - 🇭🇰HK-165.154.244.100-0889
+  - 🇭🇰HK-219.78.137.197-1180
+  - 🇭🇰HK-64.120.121.21-1218
+  - 🇭🇰HK-104.208.96.44-1240
+  - 🇭🇰HK-8.210.131.2-1885
   type: select
 rules:
 - MATCH,🔰 节点选择
