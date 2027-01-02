@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-103.225.22.54-0886
+  name: 🇭🇰HK-103.225.22.54-0897
   network: ws
   port: 56780
   server: 103.225.22.54
@@ -14,52 +14,13 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-47.86.198.75-0895
-  network: ws
-  port: 80
-  server: 47.86.198.75
-  tls: ''
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-156.245.232.239-5824
+  name: 🇭🇰HK-156.245.232.239-5836
   network: ws
   port: 35043
   server: 156.245.232.239
   tls: ''
   type: vmess
   uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-20.239.145.115-0829
-  network: ws
-  port: 443
-  server: 20.239.145.115
-  tls: ''
-  type: vmess
-  uuid: 4893ed3e-8a5f-48dc-aa1e-bbc2e67a065b
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- alterId: 2
-  cipher: auto
-  name: 🇭🇰HK-165.154.244.100-0861
-  network: ws
-  port: 443
-  server: 165.154.244.100
-  tls: tls
-  type: vmess
-  uuid: 2cc10f9c-fb02-3e45-b619-c3b98cde912a
   ws-opts:
     headers:
       Host: ''
@@ -77,15 +38,68 @@ proxies:
     headers:
       Host: ''
     path: /zz
+- alterId: 2
+  cipher: auto
+  name: 🇭🇰HK-20.239.76.193-0113
+  network: ws
+  port: 44366
+  server: 20.239.76.193
+  tls: ''
+  type: vmess
+  uuid: b51d625d-7257-32bd-af6e-60ecbf5f4cc0
+  ws-opts:
+    headers:
+      Host: 20.194.43.105
+    path: /zz
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-20.239.145.115-0826
+  network: ws
+  port: 443
+  server: 20.239.145.115
+  tls: ''
+  type: vmess
+  uuid: 4893ed3e-8a5f-48dc-aa1e-bbc2e67a065b
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 2
+  cipher: auto
+  name: 🇭🇰HK-165.154.244.100-0858
+  network: ws
+  port: 443
+  server: 165.154.244.100
+  tls: tls
+  type: vmess
+  uuid: 2cc10f9c-fb02-3e45-b619-c3b98cde912a
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-47.86.198.75-0887
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  tls: ''
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 proxy-groups:
 - name: 🔰 节点选择
   proxies:
-  - 🇭🇰HK-103.225.22.54-0886
-  - 🇭🇰HK-47.86.198.75-0895
-  - 🇭🇰HK-156.245.232.239-5824
-  - 🇭🇰HK-20.239.145.115-0829
-  - 🇭🇰HK-165.154.244.100-0861
+  - 🇭🇰HK-103.225.22.54-0897
+  - 🇭🇰HK-156.245.232.239-5836
   - 🇭🇰HK-20.239.76.193-0118
+  - 🇭🇰HK-20.239.76.193-0113
+  - 🇭🇰HK-20.239.145.115-0826
+  - 🇭🇰HK-165.154.244.100-0858
+  - 🇭🇰HK-47.86.198.75-0887
   type: select
 rules:
 - MATCH,🔰 节点选择
